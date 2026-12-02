@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 360px; font-family: -apple-system, Segoe UI, sans-serif; margin: 0; padding: 12px; background: #1e1e1e; color: #ddd; }
+  h2 { margin: 0 0 12px; font-size: 16px; }
+  input, button { width: 100%; padding: 8px; margin: 4px 0; box-sizing: border-box; border-radius: 4px; border: 1px solid #444; background: #2a2a2a; color: #ddd; }
+  button { background: #0078d7; border: none; cursor: pointer; font-weight: 600; }
+  button:hover { background: #0066b8; }
+  .item { padding: 8px; margin: 4px 0; background: #2a2a2a; border-radius: 4px; cursor: pointer; }
+  .item:hover { background: #333; }
+  .item .uri { font-size: 11px; color: #888; }
+  .hidden { display: none; }
+  .status { padding: 8px; border-radius: 4px; margin: 8px 0; font-size: 12px; }
+  .error { background: #5a1a1a; }
+  .ok { background: #1a5a2a; }
+</style>
+</head>
+<body>
+<h2>SecureVault</h2>
+<div id="login-view">
+  <input id="username" placeholder="Username" autocomplete="off">
+  <input id="master" type="password" placeholder="Master password">
+  <button id="login-btn">Unlock</button>
+  <div id="login-status"></div>
+</div>
+<div id="vault-view" class="hidden">
+  <input id="search" placeholder="Search...">
+  <div id="items"></div>
+  <button id="lock-btn" style="background:#5a1a1a;margin-top:12px">Lock</button>
+</div>
+<script src="crypto.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
